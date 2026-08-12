@@ -1,0 +1,312 @@
+2026-08-12 16:32:19,062 - INFO - Batch scoring pipeline started for test_data/all_customers.csv.
+2026-08-12 16:32:21,151 - ERROR - Failed ID 7590-VHVEG: HTTP Status 400
+2026-08-12 16:32:23,179 - ERROR - Failed ID 5575-GNVDE: HTTP Status 400
+2026-08-12 16:32:25,221 - ERROR - Failed ID 3668-QPYBK: HTTP Status 400
+2026-08-12 16:32:27,252 - ERROR - Failed ID 7795-CFOCW: HTTP Status 400
+2026-08-12 16:32:29,276 - ERROR - Failed ID 9237-HQITU: HTTP Status 400
+2026-08-12 16:32:31,339 - ERROR - Failed ID 9305-CDSKC: HTTP Status 400
+2026-08-12 16:32:33,396 - ERROR - Failed ID 1452-KIOVK: HTTP Status 400
+2026-08-12 16:32:35,465 - ERROR - Failed ID 6713-OKOMC: HTTP Status 400
+2026-08-12 16:32:37,499 - ERROR - Failed ID 7892-POOKP: HTTP Status 400
+2026-08-12 16:32:39,538 - ERROR - Failed ID 6388-TABGU: HTTP Status 400
+2026-08-12 16:32:41,608 - ERROR - Failed ID 9763-GRSKD: HTTP Status 400
+2026-08-12 16:32:43,646 - ERROR - Failed ID 7469-LKBCI: HTTP Status 400
+2026-08-12 16:32:45,704 - ERROR - Failed ID 8091-TTVAX: HTTP Status 400
+2026-08-12 16:32:47,763 - ERROR - Failed ID 0280-XJGEX: HTTP Status 400
+2026-08-12 16:32:49,796 - ERROR - Failed ID 5129-JLPIS: HTTP Status 400
+2026-08-12 16:32:51,850 - ERROR - Failed ID 3655-SNQYZ: HTTP Status 400
+2026-08-12 16:32:53,889 - ERROR - Failed ID 8191-XWSZG: HTTP Status 400
+2026-08-12 16:32:55,926 - ERROR - Failed ID 9959-WOFKT: HTTP Status 400
+2026-08-12 16:32:57,963 - ERROR - Failed ID 4190-MFLUW: HTTP Status 400
+2026-08-12 16:33:00,014 - ERROR - Failed ID 4183-MYFRB: HTTP Status 400
+2026-08-12 16:33:02,044 - ERROR - Failed ID 8779-QRDMV: HTTP Status 400
+2026-08-12 16:33:04,091 - ERROR - Failed ID 1680-VDCWW: HTTP Status 400
+2026-08-12 16:33:06,137 - ERROR - Failed ID 1066-JKSGK: HTTP Status 400
+2026-08-12 16:33:08,189 - ERROR - Failed ID 3638-WEABW: HTTP Status 400
+2026-08-12 16:33:10,243 - ERROR - Failed ID 6322-HRPFA: HTTP Status 400
+2026-08-12 16:33:12,278 - ERROR - Failed ID 6865-JZNKO: HTTP Status 400
+2026-08-12 16:33:14,334 - ERROR - Failed ID 6467-CHFZW: HTTP Status 400
+2026-08-12 16:33:16,387 - ERROR - Failed ID 8665-UTDHZ: HTTP Status 400
+2026-08-12 16:33:18,427 - ERROR - Failed ID 5248-YGIJN: HTTP Status 400
+2026-08-12 16:33:20,486 - ERROR - Failed ID 8773-HHUOZ: HTTP Status 400
+2026-08-12 16:33:22,547 - ERROR - Failed ID 3841-NFECX: HTTP Status 400
+2026-08-12 16:33:24,603 - ERROR - Failed ID 4929-XIHVW: HTTP Status 400
+2026-08-12 16:33:26,659 - ERROR - Failed ID 6827-IEAUQ: HTTP Status 400
+2026-08-12 16:33:28,700 - ERROR - Failed ID 7310-EGVHZ: HTTP Status 400
+2026-08-12 16:33:30,743 - ERROR - Failed ID 3413-BMNZE: HTTP Status 400
+2026-08-12 16:33:32,782 - ERROR - Failed ID 6234-RAAPL: HTTP Status 400
+2026-08-12 16:33:34,858 - ERROR - Failed ID 6047-YHPVI: HTTP Status 400
+2026-08-12 16:33:36,904 - ERROR - Failed ID 6572-ADKRS: HTTP Status 400
+2026-08-12 16:33:38,954 - ERROR - Failed ID 5380-WJKOV: HTTP Status 400
+2026-08-12 16:33:41,024 - ERROR - Failed ID 8168-UQWWF: HTTP Status 400
+2026-08-12 16:33:43,071 - ERROR - Failed ID 8865-TNMNX: HTTP Status 400
+2026-08-12 16:33:45,125 - ERROR - Failed ID 9489-DEDVP: HTTP Status 400
+2026-08-12 16:33:47,184 - ERROR - Failed ID 9867-JCZSP: HTTP Status 400
+2026-08-12 16:33:49,230 - ERROR - Failed ID 4671-VJLCL: HTTP Status 400
+2026-08-12 16:33:51,272 - ERROR - Failed ID 4080-IIARD: HTTP Status 400
+2026-08-12 16:33:53,326 - ERROR - Failed ID 3714-NTNFO: HTTP Status 400
+2026-08-12 16:33:55,380 - ERROR - Failed ID 5948-UJZLF: HTTP Status 400
+2026-08-12 16:33:57,426 - ERROR - Failed ID 7760-OYPDY: HTTP Status 400
+2026-08-12 16:33:59,469 - ERROR - Failed ID 7639-LIAYI: HTTP Status 400
+2026-08-12 16:34:01,521 - ERROR - Failed ID 2954-PIBKO: HTTP Status 400
+2026-08-12 16:34:03,571 - ERROR - Failed ID 8012-SOUDQ: HTTP Status 400
+2026-08-12 16:34:05,619 - ERROR - Failed ID 9420-LOJKX: HTTP Status 400
+2026-08-12 16:34:07,659 - ERROR - Failed ID 6575-SUVOI: HTTP Status 400
+2026-08-12 16:34:09,703 - ERROR - Failed ID 7495-OOKFY: HTTP Status 400
+2026-08-12 16:34:11,763 - ERROR - Failed ID 4667-QONEA: HTTP Status 400
+2026-08-12 16:34:13,797 - ERROR - Failed ID 1658-BYGOY: HTTP Status 400
+2026-08-12 16:34:15,857 - ERROR - Failed ID 8769-KKTPH: HTTP Status 400
+2026-08-12 16:34:17,918 - ERROR - Failed ID 5067-XJQFU: HTTP Status 400
+2026-08-12 16:34:19,953 - ERROR - Failed ID 3957-SQXML: HTTP Status 400
+2026-08-12 16:34:21,998 - ERROR - Failed ID 5954-BDFSG: HTTP Status 400
+2026-08-12 16:34:24,041 - ERROR - Failed ID 0434-CSFON: HTTP Status 400
+2026-08-12 16:34:26,097 - ERROR - Failed ID 1215-FIGMP: HTTP Status 400
+2026-08-12 16:34:28,161 - ERROR - Failed ID 0526-SXDJP: HTTP Status 400
+2026-08-12 16:34:30,217 - ERROR - Failed ID 0557-ASKVU: HTTP Status 400
+2026-08-12 16:34:32,262 - ERROR - Failed ID 5698-BQJOH: HTTP Status 400
+2026-08-12 16:34:34,317 - ERROR - Failed ID 5122-CYFXA: HTTP Status 400
+2026-08-12 16:34:36,365 - ERROR - Failed ID 8627-ZYGSZ: HTTP Status 400
+2026-08-12 16:34:38,426 - ERROR - Failed ID 3410-YOQBQ: HTTP Status 400
+2026-08-12 16:34:40,468 - ERROR - Failed ID 3170-NMYVV: HTTP Status 400
+2026-08-12 16:34:42,524 - ERROR - Failed ID 7410-OIEDU: HTTP Status 400
+2026-08-12 16:34:44,561 - ERROR - Failed ID 2273-QCKXA: HTTP Status 400
+2026-08-12 16:34:46,623 - ERROR - Failed ID 0731-EBJQB: HTTP Status 400
+2026-08-12 16:34:48,687 - ERROR - Failed ID 1891-QRQSA: HTTP Status 400
+2026-08-12 16:34:50,761 - ERROR - Failed ID 8028-PNXHQ: HTTP Status 400
+2026-08-12 16:34:52,799 - ERROR - Failed ID 5630-AHZIL: HTTP Status 400
+2026-08-12 16:34:54,863 - ERROR - Failed ID 2673-CXQEU: HTTP Status 400
+2026-08-12 16:34:56,939 - ERROR - Failed ID 6416-JNVRK: HTTP Status 400
+2026-08-12 16:34:58,969 - ERROR - Failed ID 5590-ZSKRV: HTTP Status 400
+2026-08-12 16:35:01,010 - ERROR - Failed ID 0191-ZHSKZ: HTTP Status 400
+2026-08-12 16:35:03,064 - ERROR - Failed ID 3887-PBQAO: HTTP Status 400
+2026-08-12 16:35:05,145 - ERROR - Failed ID 5919-TMRGD: HTTP Status 400
+2026-08-12 16:35:07,202 - ERROR - Failed ID 8108-UXRQN: HTTP Status 400
+2026-08-12 16:35:09,237 - ERROR - Failed ID 9191-MYQKX: HTTP Status 400
+2026-08-12 16:35:11,292 - ERROR - Failed ID 9919-YLNNG: HTTP Status 400
+2026-08-12 16:35:13,331 - ERROR - Failed ID 0318-ZOPWS: HTTP Status 400
+2026-08-12 16:35:15,373 - ERROR - Failed ID 4445-ZJNMU: HTTP Status 400
+2026-08-12 16:35:17,423 - ERROR - Failed ID 4808-YNLEU: HTTP Status 400
+2026-08-12 16:35:19,492 - ERROR - Failed ID 1862-QRWPE: HTTP Status 400
+2026-08-12 16:35:21,521 - ERROR - Failed ID 2796-NNUFI: HTTP Status 400
+2026-08-12 16:35:23,580 - ERROR - Failed ID 3016-KSVCP: HTTP Status 400
+2026-08-12 16:35:25,635 - ERROR - Failed ID 4767-HZZHQ: HTTP Status 400
+2026-08-12 16:35:27,693 - ERROR - Failed ID 2424-WVHPL: HTTP Status 400
+2026-08-12 16:35:29,722 - ERROR - Failed ID 7233-PAHHL: HTTP Status 400
+2026-08-12 16:35:31,778 - ERROR - Failed ID 6067-NGCEU: HTTP Status 400
+2026-08-12 16:35:33,835 - ERROR - Failed ID 9848-JQJTX: HTTP Status 400
+2026-08-12 16:35:35,895 - ERROR - Failed ID 8637-XJIVR: HTTP Status 400
+2026-08-12 16:35:37,936 - ERROR - Failed ID 9803-FTJCG: HTTP Status 400
+2026-08-12 16:35:39,980 - ERROR - Failed ID 0278-YXOOG: HTTP Status 400
+2026-08-12 16:35:42,026 - ERROR - Failed ID 3212-KXOCR: HTTP Status 400
+2026-08-12 16:35:44,053 - ERROR - Failed ID 4598-XLKNJ: HTTP Status 400
+2026-08-12 16:35:44,059 - INFO - Total requests: 100
+2026-08-12 16:35:44,059 - INFO - Failed predictions: 100
+2026-08-12 16:35:44,059 - INFO - Average churn probability: 0.0000
+2026-08-12 16:37:32,563 - INFO - Batch scoring pipeline started for test_data/all_customers.csv.
+2026-08-12 16:37:34,621 - ERROR - Failed ID 7590-VHVEG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:36,674 - ERROR - Failed ID 5575-GNVDE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:38,723 - ERROR - Failed ID 3668-QPYBK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:40,780 - ERROR - Failed ID 7795-CFOCW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:42,828 - ERROR - Failed ID 9237-HQITU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:44,883 - ERROR - Failed ID 9305-CDSKC: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:46,954 - ERROR - Failed ID 1452-KIOVK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:48,998 - ERROR - Failed ID 6713-OKOMC: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:51,051 - ERROR - Failed ID 7892-POOKP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:53,109 - ERROR - Failed ID 6388-TABGU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:55,145 - ERROR - Failed ID 9763-GRSKD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:57,190 - ERROR - Failed ID 7469-LKBCI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:37:59,227 - ERROR - Failed ID 8091-TTVAX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:01,270 - ERROR - Failed ID 0280-XJGEX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:03,319 - ERROR - Failed ID 5129-JLPIS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:05,393 - ERROR - Failed ID 3655-SNQYZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:07,449 - ERROR - Failed ID 8191-XWSZG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:09,497 - ERROR - Failed ID 9959-WOFKT: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:11,552 - ERROR - Failed ID 4190-MFLUW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:13,591 - ERROR - Failed ID 4183-MYFRB: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:15,652 - ERROR - Failed ID 8779-QRDMV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:17,709 - ERROR - Failed ID 1680-VDCWW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:19,744 - ERROR - Failed ID 1066-JKSGK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:21,801 - ERROR - Failed ID 3638-WEABW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:23,857 - ERROR - Failed ID 6322-HRPFA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:25,914 - ERROR - Failed ID 6865-JZNKO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:27,956 - ERROR - Failed ID 6467-CHFZW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:29,993 - ERROR - Failed ID 8665-UTDHZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:32,042 - ERROR - Failed ID 5248-YGIJN: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:34,076 - ERROR - Failed ID 8773-HHUOZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:36,117 - ERROR - Failed ID 3841-NFECX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:38,156 - ERROR - Failed ID 4929-XIHVW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:40,199 - ERROR - Failed ID 6827-IEAUQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:42,237 - ERROR - Failed ID 7310-EGVHZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:44,267 - ERROR - Failed ID 3413-BMNZE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:46,289 - ERROR - Failed ID 6234-RAAPL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:48,328 - ERROR - Failed ID 6047-YHPVI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:50,367 - ERROR - Failed ID 6572-ADKRS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:52,439 - ERROR - Failed ID 5380-WJKOV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:54,470 - ERROR - Failed ID 8168-UQWWF: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:56,513 - ERROR - Failed ID 8865-TNMNX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:38:58,553 - ERROR - Failed ID 9489-DEDVP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:00,591 - ERROR - Failed ID 9867-JCZSP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:02,640 - ERROR - Failed ID 4671-VJLCL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:04,697 - ERROR - Failed ID 4080-IIARD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:06,751 - ERROR - Failed ID 3714-NTNFO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:08,869 - ERROR - Failed ID 5948-UJZLF: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:10,912 - ERROR - Failed ID 7760-OYPDY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:12,950 - ERROR - Failed ID 7639-LIAYI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:15,030 - ERROR - Failed ID 2954-PIBKO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:17,074 - ERROR - Failed ID 8012-SOUDQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:19,146 - ERROR - Failed ID 9420-LOJKX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:21,209 - ERROR - Failed ID 6575-SUVOI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:23,260 - ERROR - Failed ID 7495-OOKFY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:25,316 - ERROR - Failed ID 4667-QONEA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:27,371 - ERROR - Failed ID 1658-BYGOY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:29,419 - ERROR - Failed ID 8769-KKTPH: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:31,462 - ERROR - Failed ID 5067-XJQFU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:33,520 - ERROR - Failed ID 3957-SQXML: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:35,560 - ERROR - Failed ID 5954-BDFSG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:37,633 - ERROR - Failed ID 0434-CSFON: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:39,691 - ERROR - Failed ID 1215-FIGMP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:41,722 - ERROR - Failed ID 0526-SXDJP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:43,775 - ERROR - Failed ID 0557-ASKVU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:45,810 - ERROR - Failed ID 5698-BQJOH: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:47,855 - ERROR - Failed ID 5122-CYFXA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:49,912 - ERROR - Failed ID 8627-ZYGSZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:51,957 - ERROR - Failed ID 3410-YOQBQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:54,008 - ERROR - Failed ID 3170-NMYVV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:56,071 - ERROR - Failed ID 7410-OIEDU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:39:58,120 - ERROR - Failed ID 2273-QCKXA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:00,176 - ERROR - Failed ID 0731-EBJQB: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:02,238 - ERROR - Failed ID 1891-QRQSA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:04,281 - ERROR - Failed ID 8028-PNXHQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:06,327 - ERROR - Failed ID 5630-AHZIL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:08,365 - ERROR - Failed ID 2673-CXQEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:10,423 - ERROR - Failed ID 6416-JNVRK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:12,479 - ERROR - Failed ID 5590-ZSKRV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:14,532 - ERROR - Failed ID 0191-ZHSKZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:16,588 - ERROR - Failed ID 3887-PBQAO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:18,626 - ERROR - Failed ID 5919-TMRGD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:20,683 - ERROR - Failed ID 8108-UXRQN: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:22,729 - ERROR - Failed ID 9191-MYQKX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:24,783 - ERROR - Failed ID 9919-YLNNG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:26,824 - ERROR - Failed ID 0318-ZOPWS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:28,880 - ERROR - Failed ID 4445-ZJNMU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:30,925 - ERROR - Failed ID 4808-YNLEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:32,969 - ERROR - Failed ID 1862-QRWPE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:35,025 - ERROR - Failed ID 2796-NNUFI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:37,084 - ERROR - Failed ID 3016-KSVCP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:39,139 - ERROR - Failed ID 4767-HZZHQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:41,188 - ERROR - Failed ID 2424-WVHPL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:43,228 - ERROR - Failed ID 7233-PAHHL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:45,286 - ERROR - Failed ID 6067-NGCEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:47,330 - ERROR - Failed ID 9848-JQJTX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:49,373 - ERROR - Failed ID 8637-XJIVR: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:51,416 - ERROR - Failed ID 9803-FTJCG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:53,477 - ERROR - Failed ID 0278-YXOOG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:55,543 - ERROR - Failed ID 3212-KXOCR: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:57,590 - ERROR - Failed ID 4598-XLKNJ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:40:57,601 - INFO - Total requests: 100
+2026-08-12 16:40:57,601 - INFO - Failed predictions: 100
+2026-08-12 16:40:57,601 - INFO - Average churn probability: 0.0000
+2026-08-12 16:43:05,223 - INFO - Batch scoring pipeline started for test_data/all_customers.csv.
+2026-08-12 16:43:07,321 - ERROR - Failed ID 7590-VHVEG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:09,359 - ERROR - Failed ID 5575-GNVDE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:11,426 - ERROR - Failed ID 3668-QPYBK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:13,480 - ERROR - Failed ID 7795-CFOCW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:15,532 - ERROR - Failed ID 9237-HQITU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:17,576 - ERROR - Failed ID 9305-CDSKC: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:19,612 - ERROR - Failed ID 1452-KIOVK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:21,649 - ERROR - Failed ID 6713-OKOMC: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:23,696 - ERROR - Failed ID 7892-POOKP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:25,742 - ERROR - Failed ID 6388-TABGU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:27,773 - ERROR - Failed ID 9763-GRSKD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:29,811 - ERROR - Failed ID 7469-LKBCI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:31,868 - ERROR - Failed ID 8091-TTVAX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:33,923 - ERROR - Failed ID 0280-XJGEX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:35,978 - ERROR - Failed ID 5129-JLPIS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:38,024 - ERROR - Failed ID 3655-SNQYZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:40,076 - ERROR - Failed ID 8191-XWSZG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:42,129 - ERROR - Failed ID 9959-WOFKT: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:44,173 - ERROR - Failed ID 4190-MFLUW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:46,222 - ERROR - Failed ID 4183-MYFRB: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:48,259 - ERROR - Failed ID 8779-QRDMV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:50,305 - ERROR - Failed ID 1680-VDCWW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:52,343 - ERROR - Failed ID 1066-JKSGK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:54,410 - ERROR - Failed ID 3638-WEABW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:56,442 - ERROR - Failed ID 6322-HRPFA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:43:58,469 - ERROR - Failed ID 6865-JZNKO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:00,525 - ERROR - Failed ID 6467-CHFZW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:02,580 - ERROR - Failed ID 8665-UTDHZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:04,628 - ERROR - Failed ID 5248-YGIJN: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:06,667 - ERROR - Failed ID 8773-HHUOZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:08,719 - ERROR - Failed ID 3841-NFECX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:10,749 - ERROR - Failed ID 4929-XIHVW: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:12,809 - ERROR - Failed ID 6827-IEAUQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:14,839 - ERROR - Failed ID 7310-EGVHZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:16,867 - ERROR - Failed ID 3413-BMNZE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:18,951 - ERROR - Failed ID 6234-RAAPL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:20,992 - ERROR - Failed ID 6047-YHPVI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:23,025 - ERROR - Failed ID 6572-ADKRS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:25,084 - ERROR - Failed ID 5380-WJKOV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:27,143 - ERROR - Failed ID 8168-UQWWF: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:29,181 - ERROR - Failed ID 8865-TNMNX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:31,226 - ERROR - Failed ID 9489-DEDVP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:33,263 - ERROR - Failed ID 9867-JCZSP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:35,306 - ERROR - Failed ID 4671-VJLCL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:37,337 - ERROR - Failed ID 4080-IIARD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:39,386 - ERROR - Failed ID 3714-NTNFO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:41,417 - ERROR - Failed ID 5948-UJZLF: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:43,446 - ERROR - Failed ID 7760-OYPDY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:45,482 - ERROR - Failed ID 7639-LIAYI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:47,513 - ERROR - Failed ID 2954-PIBKO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:49,565 - ERROR - Failed ID 8012-SOUDQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:51,616 - ERROR - Failed ID 9420-LOJKX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:53,655 - ERROR - Failed ID 6575-SUVOI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:55,720 - ERROR - Failed ID 7495-OOKFY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:57,768 - ERROR - Failed ID 4667-QONEA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:44:59,794 - ERROR - Failed ID 1658-BYGOY: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:01,830 - ERROR - Failed ID 8769-KKTPH: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:03,867 - ERROR - Failed ID 5067-XJQFU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:05,904 - ERROR - Failed ID 3957-SQXML: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:07,960 - ERROR - Failed ID 5954-BDFSG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:10,044 - ERROR - Failed ID 0434-CSFON: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:12,065 - ERROR - Failed ID 1215-FIGMP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:14,106 - ERROR - Failed ID 0526-SXDJP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:16,159 - ERROR - Failed ID 0557-ASKVU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:18,215 - ERROR - Failed ID 5698-BQJOH: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:20,260 - ERROR - Failed ID 5122-CYFXA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:22,320 - ERROR - Failed ID 8627-ZYGSZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:24,355 - ERROR - Failed ID 3410-YOQBQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:26,421 - ERROR - Failed ID 3170-NMYVV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:28,456 - ERROR - Failed ID 7410-OIEDU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:30,488 - ERROR - Failed ID 2273-QCKXA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:32,537 - ERROR - Failed ID 0731-EBJQB: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:34,573 - ERROR - Failed ID 1891-QRQSA: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:36,628 - ERROR - Failed ID 8028-PNXHQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:38,680 - ERROR - Failed ID 5630-AHZIL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:40,713 - ERROR - Failed ID 2673-CXQEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:42,757 - ERROR - Failed ID 6416-JNVRK: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:44,793 - ERROR - Failed ID 5590-ZSKRV: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:46,839 - ERROR - Failed ID 0191-ZHSKZ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:48,897 - ERROR - Failed ID 3887-PBQAO: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:50,936 - ERROR - Failed ID 5919-TMRGD: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:52,971 - ERROR - Failed ID 8108-UXRQN: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:55,042 - ERROR - Failed ID 9191-MYQKX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:57,086 - ERROR - Failed ID 9919-YLNNG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:45:59,154 - ERROR - Failed ID 0318-ZOPWS: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:01,198 - ERROR - Failed ID 4445-ZJNMU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:03,258 - ERROR - Failed ID 4808-YNLEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:05,316 - ERROR - Failed ID 1862-QRWPE: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:07,373 - ERROR - Failed ID 2796-NNUFI: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:09,429 - ERROR - Failed ID 3016-KSVCP: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:11,455 - ERROR - Failed ID 4767-HZZHQ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:13,481 - ERROR - Failed ID 2424-WVHPL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:15,497 - ERROR - Failed ID 7233-PAHHL: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:17,519 - ERROR - Failed ID 6067-NGCEU: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:19,550 - ERROR - Failed ID 9848-JQJTX: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:21,601 - ERROR - Failed ID 8637-XJIVR: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:23,644 - ERROR - Failed ID 9803-FTJCG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:25,682 - ERROR - Failed ID 0278-YXOOG: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:27,745 - ERROR - Failed ID 3212-KXOCR: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:29,777 - ERROR - Failed ID 4598-XLKNJ: HTTP Status 400 - {"detail":"Prediction error: unhashable type: 'dict'"}
+2026-08-12 16:46:29,789 - INFO - Total requests: 100
+2026-08-12 16:46:29,790 - INFO - Failed predictions: 100
+2026-08-12 16:46:29,790 - INFO - Average churn probability: 0.0000
